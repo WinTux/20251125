@@ -1,0 +1,6 @@
+10
+20
+30
+40
+Hola mundo
+Este es un archivo de texto
